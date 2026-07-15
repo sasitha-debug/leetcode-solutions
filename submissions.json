@@ -22,6 +22,17 @@
     ]
   },
   {
+    "id": 4,
+    "title": "Median of Two Sorted Arrays",
+    "title_slug": "median-of-two-sorted-arrays",
+    "difficulty": "Hard",
+    "skills": [
+      "Array",
+      "Binary Search",
+      "Divide and Conquer"
+    ]
+  },
+  {
     "id": 2620,
     "title": "Counter",
     "title_slug": "counter",
