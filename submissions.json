@@ -33,6 +33,18 @@
     ]
   },
   {
+    "id": 5,
+    "title": "Longest Palindromic Substring",
+    "title_slug": "longest-palindromic-substring",
+    "difficulty": "Medium",
+    "skills": [
+      "Dynamic Programming",
+      "Manacher",
+      "String",
+      "Two Pointers"
+    ]
+  },
+  {
     "id": 2620,
     "title": "Counter",
     "title_slug": "counter",
