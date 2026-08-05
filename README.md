@@ -12,4 +12,5 @@
 | 0005 | [Longest Palindromic Substring](https://leetcode.com/problems/longest-palindromic-substring) | Medium | `Dynamic Programming` `Manacher` `String` `Two Pointers` |
 | 2620 | [Counter](https://leetcode.com/problems/counter) | Easy |  |
 | 2667 | [Create Hello World Function](https://leetcode.com/problems/create-hello-world-function) | Easy |  |
+| 3310 | [Remove Methods From Project](https://leetcode.com/problems/remove-methods-from-project) | Medium | `Breadth-First Search` `Depth-First Search` `Graph Theory` |
 | 3731 | [Find Missing Elements](https://leetcode.com/problems/find-missing-elements) | Easy | `Array` `Hash Table` `Sorting` |

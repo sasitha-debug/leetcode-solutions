@@ -59,6 +59,17 @@
     "skills": []
   },
   {
+    "id": 3310,
+    "title": "Remove Methods From Project",
+    "title_slug": "remove-methods-from-project",
+    "difficulty": "Medium",
+    "skills": [
+      "Breadth-First Search",
+      "Depth-First Search",
+      "Graph Theory"
+    ]
+  },
+  {
     "id": 3731,
     "title": "Find Missing Elements",
     "title_slug": "find-missing-elements",
