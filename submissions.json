@@ -70,6 +70,16 @@
     ]
   },
   {
+    "id": 3345,
+    "title": "Smallest Divisible Digit Product I",
+    "title_slug": "smallest-divisible-digit-product-i",
+    "difficulty": "Easy",
+    "skills": [
+      "Enumeration",
+      "Math"
+    ]
+  },
+  {
     "id": 3731,
     "title": "Find Missing Elements",
     "title_slug": "find-missing-elements",
