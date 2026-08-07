@@ -80,6 +80,19 @@
     ]
   },
   {
+    "id": 3348,
+    "title": "Smallest Divisible Digit Product II",
+    "title_slug": "smallest-divisible-digit-product-ii",
+    "difficulty": "Hard",
+    "skills": [
+      "Backtracking",
+      "Greedy",
+      "Math",
+      "Number Theory",
+      "String"
+    ]
+  },
+  {
     "id": 3731,
     "title": "Find Missing Elements",
     "title_slug": "find-missing-elements",
